@@ -1,3 +1,3 @@
 Welcome to the kurapika wiki!
 
-* [Create Command](#createcommand)
+* [Create Command](https://github.com/Miouns/kurapika/wiki/Create-Command)
