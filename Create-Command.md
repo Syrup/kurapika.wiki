@@ -17,6 +17,7 @@ class TestCommand extends Command {
   constructor() {
     super("test", {
       aliases: ["test"],
+      category: "Category",
       description: {
         content: "test command",
         usage: "test",
@@ -36,8 +37,9 @@ Let me explain...
 * `Class NameCommand extends Command` - This is so that the system knows that there is a command in this file
 * `constructor()` - yeah this is constructor
 * `super("name", ...)` - it's for the command name
-* `super("name", { aliases: ["name", "aliases"] })` - In the aliases array at the very beginning you have to enter the name of the command, otherwise the command will not run
-* `super("name", { description: { content: "this is description", usage: "this is usage", example: ["this is example in array"] } })` - This is the part where you describe your command
+* `aliases: ["name", "aliases"]` - In the aliases array at the very beginning you have to enter the name of the command, otherwise the command will not run
+* `category: "Category"` - This is the place where you assign categories to your commands
+* `description: { content: "this is description", usage: "this is usage", example: ["this is example in array"] }` - This is the part where you describe your command
 * `exec(msg, ...) { ... }` - This is the part where you create how to get your code running
 * `module.exports = NameCommand` - This is the part where your file returns the command class
 
